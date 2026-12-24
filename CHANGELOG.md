@@ -5,6 +5,8 @@ how releases are made is in [docs/RELEASING.md](docs/RELEASING.md).
 
 ## Unreleased
 
+## 0.6.0 — 2026-12-23
+
 - **Tidy the menu bar.** Settings → Menu Bar puts an arrow in the menu bar: ⌘-drag the icons you
   rarely need left of it, and a click on the arrow hides them (or shows them again). They can hide
   again on their own after a few seconds, stay hidden across restarts, and can have a shortcut.
@@ -20,6 +22,18 @@ how releases are made is in [docs/RELEASING.md](docs/RELEASING.md).
 - **Screen translation settles.** Holding F2 no longer takes every highlight down and reads the
   screen again, over and over: NyCopilot could see its own overlay in the screen it watched, when
   it had started before its menu bar icon was up. Pointing at a block shows its translation again.
+
+### New
+
+- A menu bar clock for any time zone, with more zones a click away (#15)
+- Show hidden icons in a bar under the menu bar (#16)
+- Hide menu bar icons behind an arrow (#14)
+
+### Fixed
+
+- Snooze alarms, quit crash, capture and GIF lifecycle, Ask follow-ups, inbox undo (#18)
+- Menu Bar off and on puts the arrow back where it was (#17)
+- Screen translation leaves its own overlay out, so it settles (#13)
 
 ## 0.5.0 — 2026-11-03
 
